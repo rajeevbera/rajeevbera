@@ -46,15 +46,6 @@ The part I still had to do? Decide what should happen when things went wrong. AI
 
 I’ve written more than 100 technical articles, including pieces for [C# Corner](https://www.c-sharpcorner.com/article/ask-more-from-git-cool-tips/), [Opensource.com](https://opensource.com/users/acompiler) and [DZone](https://dzone.com/articles/exploratory-programming-challenges-and-keys-to-suc). [Read my story](https://rajeevbera.com/about).
 
-## Two C# projects to explore
-
-| Project | What it does | A design question to try |
-| --- | --- | --- |
-| [**SimpleServer**](https://github.com/rajeevbera/SimpleServer) | Serves a local static website from a folder you choose. | How would you keep requests inside that folder? |
-| [**ClipboardManager**](https://github.com/rajeevbera/ClipboardManager) | Keeps a history of copied text on Windows. | How would you stop a copied password from ending up in the history? |
-
-If you have a different approach, open an issue on the project and tell me what you’d change and why.
-
 ## Latest videos
 
 <!-- VIDEOS:START -->
@@ -93,7 +84,14 @@ If you have a different approach, open an issue on the project and tell me what 
 </table>
 <!-- VIDEOS:END -->
 
-[Browse all videos](https://www.youtube.com/@RajeevBera/videos) · [Read my articles](https://rajeevbera.com/articles)
+[Browse all videos](https://www.youtube.com/@RajeevBera/videos)
+
+## Latest articles
+
+<!-- ARTICLES:START -->
+<!-- ARTICLES:END -->
+
+[Browse all articles](https://rajeevbera.com/articles)
 
 ## What are you designing right now?
 

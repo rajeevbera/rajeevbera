@@ -1,4 +1,4 @@
-name: Update latest videos
+name: Update latest videos and articles
 on:
   push:
     branches: [main]
@@ -20,11 +20,15 @@ jobs:
       - uses: actions/checkout@v7
       - name: Read Rajeev's YouTube feed
         run: python3 .github/update_videos.py
+      - name: Read the public article feed
+        if: ${{ !cancelled() }}
+        run: python3 .github/update_articles.py
       - name: Publish changes to the profile
+        if: ${{ !cancelled() }}
         run: |
           git add README.md
           if git diff --cached --quiet; then exit 0; fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "Refresh latest YouTube videos"
+          git commit -m "Refresh latest videos and articles"
           git push
