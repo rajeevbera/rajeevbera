@@ -22,11 +22,34 @@ for entry in ET.fromstring(feed).findall("{*}entry"):
     items[key] = (entry.findtext("{*}published", ""), title)
 if not items:
     raise SystemExit("No valid videos. Keeping the existing list.")
-lines = []
-for key in sorted(items, key=lambda k: items[k][0], reverse=True)[:5]:
-    _, title = items[key]
-    label = html.escape(title).replace("[", "&#91;").replace("]", "&#93;")
-    lines.append(f'- <a href="https://www.youtube.com/watch?v={key}">{label}</a>')
+latest = sorted(items, key=lambda k: items[k][0], reverse=True)[:5]
+lines = ["<table>"]
+for index, key in enumerate(latest):
+    title = html.escape(items[key][1])
+    featured = index == 0
+    if featured or index % 2:
+        lines.append("<tr>")
+    span = 'colspan="2"' if featured or (index % 2 and index == len(latest) - 1) else 'width="50%"'
+    size = "640" if featured else "320"
+    thumb = "mqdefault"
+    if featured:
+        url = f"https://i.ytimg.com/vi/{key}/maxresdefault.jpg"
+        try:
+            with urllib.request.urlopen(urllib.request.Request(url, method="HEAD"), timeout=8) as response:
+                if response.status == 200:
+                    thumb = "maxresdefault"
+        except OSError:
+            pass  # Some uploads only have standard thumbnails.
+    lines.extend([
+        f'<td {span} align="center" valign="top">',
+        f'<a href="https://www.youtube.com/watch?v={key}">',
+        f'<img src="https://i.ytimg.com/vi/{key}/{thumb}.jpg" width="{size}" alt="Watch {title}"><br>',
+        f'<strong>{title}</strong></a>',
+        '</td>',
+    ])
+    if index % 2 == 0 or index == len(latest) - 1:
+        lines.append("</tr>")
+lines.append("</table>")
 path = Path("README.md")
 text = path.read_text(encoding="utf-8")
 start, end = "<!-- VIDEOS:START -->", "<!-- VIDEOS:END -->"
