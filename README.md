@@ -1,4 +1,4 @@
-[![Rajeev Bera | Think Like an Architect. System design, trade-offs and real-world decisions.](assets/banner.png)](https://www.rajeevbera.com/guide)
+[![Rajeev Bera | Think Like an Architect. System design, trade-offs and real-world decisions.](assets/banner.png)](https://rajeevbera.com/guide)
 
 ## I help developers think like software architects.
 
@@ -14,7 +14,7 @@ My free PDF, **Think Like an Architect**, gives you three diagrams to bring to y
 - Which tasks can wait in a queue?
 - When does a cache make things worse?
 
-<a href="https://www.rajeevbera.com/guide"><img src="assets/guide-button.png" width="246" alt="Get the free guide by email"></a>
+<a href="https://rajeevbera.com/guide"><img src="assets/guide-button.png" width="246" alt="Get the free guide by email"></a>
 
 You’ll also get my system design emails. Unsubscribe anytime.
 
@@ -44,7 +44,7 @@ In August 2026, I tried to build software without editing a single line by hand.
 
 The part I still had to do? Decide what should happen when things went wrong. AI could build either version of that checkout. I had to choose which one a customer would experience.
 
-I’ve written more than 100 technical articles, including pieces for [C# Corner](https://www.c-sharpcorner.com/article/ask-more-from-git-cool-tips/), [Opensource.com](https://opensource.com/users/acompiler) and [DZone](https://dzone.com/articles/exploratory-programming-challenges-and-keys-to-suc). [Read my story](https://www.rajeevbera.com/about).
+I’ve written more than 100 technical articles, including pieces for [C# Corner](https://www.c-sharpcorner.com/article/ask-more-from-git-cool-tips/), [Opensource.com](https://opensource.com/users/acompiler) and [DZone](https://dzone.com/articles/exploratory-programming-challenges-and-keys-to-suc). [Read my story](https://rajeevbera.com/about).
 
 ## Two C# projects to explore
 
@@ -58,17 +58,45 @@ If you have a different approach, open an issue on the project and tell me what 
 ## Latest videos
 
 <!-- VIDEOS:START -->
-- <a href="https://www.youtube.com/watch?v=zCLxf3RC6QQ">Git Full Course From Beginner to Advanced – Master Git Like a Pro</a>
-- <a href="https://www.youtube.com/watch?v=WDCqKIwMwW4">Git Like a Pro: Master Automation and Hooks</a>
-- <a href="https://www.youtube.com/watch?v=6utk-RqgQnE">Git Like a Pro: Master Merge, Rebase and Cherry-Pick</a>
-- <a href="https://www.youtube.com/watch?v=3nolxdc64A8">Git Like a Pro: From Commands to Pull Requests</a>
-- <a href="https://www.youtube.com/watch?v=hDvkGbSz6t0">Git Fundamentals: What They Don&#x27;t Tell You in Tutorials</a>
+<table>
+<tr>
+<td colspan="2" align="center" valign="top">
+<a href="https://www.youtube.com/watch?v=zCLxf3RC6QQ">
+<img src="https://i.ytimg.com/vi/zCLxf3RC6QQ/maxresdefault.jpg" width="640" alt="Watch Git Full Course From Beginner to Advanced – Master Git Like a Pro"><br>
+<strong>Git Full Course From Beginner to Advanced – Master Git Like a Pro</strong></a>
+</td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="top">
+<a href="https://www.youtube.com/watch?v=WDCqKIwMwW4">
+<img src="https://i.ytimg.com/vi/WDCqKIwMwW4/mqdefault.jpg" width="320" alt="Watch Git Like a Pro: Master Automation and Hooks"><br>
+<strong>Git Like a Pro: Master Automation and Hooks</strong></a>
+</td>
+<td width="50%" align="center" valign="top">
+<a href="https://www.youtube.com/watch?v=6utk-RqgQnE">
+<img src="https://i.ytimg.com/vi/6utk-RqgQnE/mqdefault.jpg" width="320" alt="Watch Git Like a Pro: Master Merge, Rebase and Cherry-Pick"><br>
+<strong>Git Like a Pro: Master Merge, Rebase and Cherry-Pick</strong></a>
+</td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="top">
+<a href="https://www.youtube.com/watch?v=3nolxdc64A8">
+<img src="https://i.ytimg.com/vi/3nolxdc64A8/mqdefault.jpg" width="320" alt="Watch Git Like a Pro: From Commands to Pull Requests"><br>
+<strong>Git Like a Pro: From Commands to Pull Requests</strong></a>
+</td>
+<td width="50%" align="center" valign="top">
+<a href="https://www.youtube.com/watch?v=hDvkGbSz6t0">
+<img src="https://i.ytimg.com/vi/hDvkGbSz6t0/mqdefault.jpg" width="320" alt="Watch Git Fundamentals: What They Don&#x27;t Tell You in Tutorials"><br>
+<strong>Git Fundamentals: What They Don&#x27;t Tell You in Tutorials</strong></a>
+</td>
+</tr>
+</table>
 <!-- VIDEOS:END -->
 
-[Browse all videos](https://www.youtube.com/@RajeevBera/videos) · [Read my articles](https://www.rajeevbera.com/articles)
+[Browse all videos](https://www.youtube.com/@RajeevBera/videos) · [Read my articles](https://rajeevbera.com/articles)
 
 ## What are you designing right now?
 
-If you’re weighing two approaches, [send me the decision you’re stuck on](https://www.rajeevbera.com/contact). Tell me what you’re building and what could go wrong. I might walk through it in a future video.
+If you’re weighing two approaches, [send me the decision you’re stuck on](https://rajeevbera.com/contact). Tell me what you’re building and what could go wrong. I might walk through it in a future video.
 
-**[Get Think Like an Architect and join my email list](https://www.rajeevbera.com/guide)**
+**[Get Think Like an Architect and join my email list](https://rajeevbera.com/guide)**
