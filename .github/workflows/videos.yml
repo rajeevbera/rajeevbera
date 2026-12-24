@@ -1,0 +1,30 @@
+name: Update latest videos
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: '0 10 * * *'
+      timezone: Europe/London
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: profile-videos
+  cancel-in-progress: false
+jobs:
+  update:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+      - name: Read Rajeev's YouTube feed
+        run: python3 .github/update_videos.py
+      - name: Publish changes to the profile
+        run: |
+          git add README.md
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Refresh latest YouTube videos"
+          git push

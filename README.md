@@ -1,85 +1,74 @@
-# Welcome to My Learning Repositories 👨‍💻🚀
+[![Rajeev Bera | Think Like an Architect. System design, trade-offs and real-world decisions.](assets/banner.png)](https://www.rajeevbera.com/guide)
 
-Hey there! 👋 I'm excited to have you here. 
+## I help developers think like software architects.
 
-This GitHub repository is a hub for **learning**, **improving your coding skills**, and even **making a career switch into IT**. 
+<img align="right" width="145" src="assets/guide.webp" alt="Cover of Think Like an Architect by Rajeev Bera">
 
-Every week, I share a **new project**, **coding tutorial**, or **sample code** repository that can help you on your journey to becoming a better developer. 
+You’ve just proposed adding a cache. Someone asks, **“How long can we afford to show the wrong price?”**
 
-Whether you're just starting out or looking to level up, there's something here for everyone.
+That’s the question I want you to feel ready to answer.
 
+My free PDF, **Think Like an Architect**, gives you three diagrams to bring to your next design review.
 
+- When should you split an app into services?
+- Which tasks can wait in a queue?
+- When does a cache make things worse?
 
+<a href="https://www.rajeevbera.com/guide"><img src="assets/guide-button.png" width="246" alt="Get the free guide by email"></a>
 
-## What Can You Expect? 📚
+You’ll also get my system design emails. Unsubscribe anytime.
 
-- **Weekly Code Repos**: Each week, I’ll be dropping a new code repository covering various topics.
-  
-  From beginner-friendly projects to more advanced topics, you'll get hands-on practice that will help you sharpen your skills and tackle real-world problems.
+<br clear="right">
 
-  
-- **Switch to IT**: If you're working outside the tech industry and thinking about switching into IT, these repos might be exactly what you need to get started!
+## What happens when the receipt fails?
 
-   I focus on practical projects that can help you **build a portfolio**, **showcase your skills**, and **get job-ready** for a career in tech.
-  
-  
-- **Pro Tips**: Along with code, I also share **pro tips** and **best practices** that can make a difference in how you approach learning and coding.
-  
+A customer pays for a pair of shoes. The order is saved, but the email service goes down. What should the customer see?
 
-## Follow My YouTube Channel for More Insights! 🎥
+If checkout says “Try again”, they might pay twice. Here’s how I’d design it.
 
-I'm also running a **YouTube channel**, where I dive deeper into coding concepts, share **project walkthroughs**, and provide **career advice**. 
+![Checkout saves the order and a receipt request in one transaction, then returns the order number. A worker sends the receipt separately and retries failures.](assets/checkout.png)
 
-Whether you want to see code in action or learn how to transition into tech, **this channel** is packed with content to help you succeed. [Rajeev Bera](https://youtube.com/@RajeevBera)
+**The customer gets an order number straight away.** We can retry the receipt later because we saved the request alongside the order.
 
+There’s a cost. Our team now has to spot stuck receipts and prevent duplicate sends. I’d accept that extra work to keep an email outage from interrupting checkout.
 
+Try this in your next review. **Which part of this request does the customer actually need to wait for?**
 
-## Newsletter - Get Pro Tips Straight to Your Inbox! ✉️
+## Why I care about these decisions
 
-Want more? I send out a **newsletter** occasionally where I share **exclusive pro tips**, coding resources, and updates on new content.
+![Rajeev Bera working at the United Nations in Denmark in 2011](assets/denmark.webp)
 
-Don’t miss out on these gems! Sign up here to stay updated: [Newsletter Link](https://RajeevBera.com)
+In 2011, I joined the United Nations in Denmark for my first international role. That’s me at my desk. I later moved to the UK, where I’ve worked with organisations including the NHS and CGI.
 
+In August 2026, I tried to build software without editing a single line by hand. In under 90 days, I built a live website and two prototypes. AI wrote over 100,000 lines of code.
 
+The part I still had to do? Decide what should happen when things went wrong. AI could build either version of that checkout. I had to choose which one a customer would experience.
 
-## How to Use These Repositories 💻
+I’ve written more than 100 technical articles, including pieces for [C# Corner](https://www.c-sharpcorner.com/article/ask-more-from-git-cool-tips/), [Opensource.com](https://opensource.com/users/acompiler) and [DZone](https://dzone.com/articles/exploratory-programming-challenges-and-keys-to-suc). [Read my story](https://www.rajeevbera.com/about).
 
-1. **Clone or download** the repo you're interested in.
-2. Follow the **instructions** in the repo's `README` file to get started with the project.
-3. **Learn**, **tinker**, and **experiment**! 
-4. Feel free to reach out if you have questions or want to share your progress. I love seeing how others take these projects and make them their own!
+## Two C# projects to explore
 
+| Project | What it does | A design question to try |
+| --- | --- | --- |
+| [**SimpleServer**](https://github.com/rajeevbera/SimpleServer) | Serves a local static website from a folder you choose. | How would you keep requests inside that folder? |
+| [**ClipboardManager**](https://github.com/rajeevbera/ClipboardManager) | Keeps a history of copied text on Windows. | How would you stop a copied password from ending up in the history? |
 
+If you have a different approach, open an issue on the project and tell me what you’d change and why.
 
-   
+## Latest videos
 
-## Contributions Welcome! 🤝
+<!-- VIDEOS:START -->
+- <a href="https://www.youtube.com/watch?v=zCLxf3RC6QQ">Git Full Course From Beginner to Advanced – Master Git Like a Pro</a>
+- <a href="https://www.youtube.com/watch?v=WDCqKIwMwW4">Git Like a Pro: Master Automation and Hooks</a>
+- <a href="https://www.youtube.com/watch?v=6utk-RqgQnE">Git Like a Pro: Master Merge, Rebase and Cherry-Pick</a>
+- <a href="https://www.youtube.com/watch?v=3nolxdc64A8">Git Like a Pro: From Commands to Pull Requests</a>
+- <a href="https://www.youtube.com/watch?v=hDvkGbSz6t0">Git Fundamentals: What They Don&#x27;t Tell You in Tutorials</a>
+<!-- VIDEOS:END -->
 
-If you have ideas or improvements for any of the repos, feel free to **open an issue** or **submit a pull request**. Let's learn and grow together as a community.
+[Browse all videos](https://www.youtube.com/@RajeevBera/videos) · [Read my articles](https://www.rajeevbera.com/articles)
 
+## What are you designing right now?
 
+If you’re weighing two approaches, [send me the decision you’re stuck on](https://www.rajeevbera.com/contact). Tell me what you’re building and what could go wrong. I might walk through it in a future video.
 
-
-## License
-
-All of my repository is licensed under the MIT License. You are free to use, modify, and distribute the code.
-
-[Read the full MIT License here](https://opensource.org/licenses/MIT).
-
-
-
-
-## Let's Connect! 🌍
-
-- **YouTube**: [RajeevBera](https://youtube.com/@RajeevBera)
-- **Newsletter**: [Sign Up](https://RajeevBera.com)
-- **GitHub**: You're already here, so feel free to browse through the repos and get started!
-
----
-
-
-Remember, **learning is a journey**. 
-
-Whether you're here to build your first project or to switch careers into tech, you've made the right choice. Let's code, learn, and grow together!
-
-Happy coding! 💻✨
+**[Get Think Like an Architect and join my email list](https://www.rajeevbera.com/guide)**
