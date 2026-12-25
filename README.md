@@ -52,33 +52,33 @@ I’ve written more than 100 technical articles, including pieces for [C# Corner
 <table>
 <tr>
 <td colspan="2" align="center" valign="top">
-<a href="https://www.youtube.com/watch?v=zCLxf3RC6QQ">
-<img src="https://i.ytimg.com/vi/zCLxf3RC6QQ/maxresdefault.jpg" width="640" alt="Watch Git Full Course From Beginner to Advanced – Master Git Like a Pro"><br>
-<strong>Git Full Course From Beginner to Advanced – Master Git Like a Pro</strong></a>
+<a href="https://www.youtube.com/watch?v=0eOeP93xOqQ">
+<img src="https://i.ytimg.com/vi/0eOeP93xOqQ/maxresdefault.jpg" width="640" alt="Watch AI Can Write Code. What Should Developers Learn in 2027 ?"><br>
+<strong>AI Can Write Code. What Should Developers Learn in 2027 ?</strong></a>
 </td>
 </tr>
 <tr>
+<td width="50%" align="center" valign="top">
+<a href="https://www.youtube.com/watch?v=zCLxf3RC6QQ">
+<img src="https://i.ytimg.com/vi/zCLxf3RC6QQ/mqdefault.jpg" width="320" alt="Watch Git Full Course From Beginner to Advanced – Master Git Like a Pro"><br>
+<strong>Git Full Course From Beginner to Advanced – Master Git Like a Pro</strong></a>
+</td>
 <td width="50%" align="center" valign="top">
 <a href="https://www.youtube.com/watch?v=WDCqKIwMwW4">
 <img src="https://i.ytimg.com/vi/WDCqKIwMwW4/mqdefault.jpg" width="320" alt="Watch Git Like a Pro: Master Automation and Hooks"><br>
 <strong>Git Like a Pro: Master Automation and Hooks</strong></a>
 </td>
+</tr>
+<tr>
 <td width="50%" align="center" valign="top">
 <a href="https://www.youtube.com/watch?v=6utk-RqgQnE">
 <img src="https://i.ytimg.com/vi/6utk-RqgQnE/mqdefault.jpg" width="320" alt="Watch Git Like a Pro: Master Merge, Rebase and Cherry-Pick"><br>
 <strong>Git Like a Pro: Master Merge, Rebase and Cherry-Pick</strong></a>
 </td>
-</tr>
-<tr>
 <td width="50%" align="center" valign="top">
 <a href="https://www.youtube.com/watch?v=3nolxdc64A8">
 <img src="https://i.ytimg.com/vi/3nolxdc64A8/mqdefault.jpg" width="320" alt="Watch Git Like a Pro: From Commands to Pull Requests"><br>
 <strong>Git Like a Pro: From Commands to Pull Requests</strong></a>
-</td>
-<td width="50%" align="center" valign="top">
-<a href="https://www.youtube.com/watch?v=hDvkGbSz6t0">
-<img src="https://i.ytimg.com/vi/hDvkGbSz6t0/mqdefault.jpg" width="320" alt="Watch Git Fundamentals: What They Don&#x27;t Tell You in Tutorials"><br>
-<strong>Git Fundamentals: What They Don&#x27;t Tell You in Tutorials</strong></a>
 </td>
 </tr>
 </table>
@@ -89,6 +89,10 @@ I’ve written more than 100 technical articles, including pieces for [C# Corner
 ## Latest articles
 
 <!-- ARTICLES:START -->
+<table>
+<tr><th>Published</th><th>Article</th></tr>
+<tr><td>25 Dec 2026</td><td><a href="https://rajeevbera.com/think-like-an-architect">Think Like an Architect: My 2027 Goal</a></td></tr>
+</table>
 <!-- ARTICLES:END -->
 
 [Browse all articles](https://rajeevbera.com/articles)
